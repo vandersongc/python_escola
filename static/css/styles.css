@@ -1,0 +1,115 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+header{
+    background-color: #4CAF50;
+    color: #fff;
+    padding: 1rem 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo{
+    text-decoration: none;
+    color: #fff;    
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+.logo:hover{    
+    color: #fff;
+}
+
+.menu{
+    font-weight: bold;
+}
+.menu a { 
+    color: #fff;
+    text-decoration: none;
+    margin-left: 15px;
+}   
+main{
+
+    padding: 3rem;
+    
+}
+.login-page{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 92.5vh;    
+}
+
+.login-container{
+    max-width: 400px;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    width: 24rem;
+    height: 22rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.login-form{
+    width: 100%;
+    padding: 1rem;
+}
+.login-form input{
+    width: 100%;
+    padding: 0.5rem;
+    margin-bottom: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+.login-form button{
+    padding: 0.7rem;
+    width: 100%;       
+    background-color: #4CAF50;
+    color: #fff;    
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.login-form button:hover{
+    background-color: #45a049;
+}           
+
+.register-container{    
+    margin: 50px auto;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    width: 24rem;
+    height: 42rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+p {
+    margin-top: 1rem;
+}
+
+.message-container {    
+    position: absolute;
+    display: flex;    
+    align-items: center;
+    justify-content: center;    
+    width: 100%;
+    margin-top: 1rem;
+}
